@@ -1,0 +1,39 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "nbrain-sqlite-d1-mena",
+  "description": "Deterministic SQLite3 UDF extension & pure-SQL Cloudflare D1 / Turso LibSQL triggers for Saudi ZATCA TLV QR, 2/3-decimal MENA VAT, Arab IBAN MOD-97, GS1 GTIN-14, ISO 6346 containers & Saudi EOSB.",
+  "version": "1.0.0",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "codeRepository": "https://github.com/NBrain-Studio/nbrain-sqlite-d1-mena",
+  "programmingLanguage": [
+    "Python",
+    "JavaScript",
+    "SQL"
+  ],
+  "keywords": [
+    "sqlite",
+    "cloudflare-d1",
+    "turso",
+    "libsql",
+    "zatca",
+    "vat",
+    "iban",
+    "edge-database",
+    "mena",
+    "nbrain"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Nadeem Mohamed",
+      "familyName": "Badr El-Din",
+      "@id": "https://orcid.org/0009-0005-5836-2631",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "NBrain",
+        "url": "https://nbra.in"
+      }
+    }
+  ]
+}

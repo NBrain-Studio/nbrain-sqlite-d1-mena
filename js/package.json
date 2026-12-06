@@ -1,0 +1,7 @@
+{
+  "name": "nbrain-sqlite-mena",
+  "version": "1.0.0",
+  "description": "Deterministic SQLite3, Node node:sqlite, Cloudflare D1 & Turso LibSQL MENA Compliance UDF Pack by NBrain",
+  "main": "nbrain-sqlite-mena.js",
+  "license": "MIT"
+}

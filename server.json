@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.NBrain-Studio/nbrain-sqlite-d1-mena",
+  "description": "Embedded SQLite3, Node node:sqlite, Cloudflare D1 & Turso LibSQL MENA Compliance UDFs",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/NBrain-Studio/nbrain-sqlite-d1-mena",
+    "source": "github"
+  },
+  "websiteUrl": "https://nbrain-studio.github.io/nbrain-sqlite-d1-mena/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nbra.in/mcp"
+    }
+  ]
+}

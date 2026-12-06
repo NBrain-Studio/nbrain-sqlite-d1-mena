@@ -1,0 +1,9 @@
+# nbrain-sqlite-d1-mena
+> Deterministic SQLite3 UDF extension, Node 22/24 built-in node:sqlite registrar & pure-SQL Cloudflare D1 / Turso LibSQL triggers for Saudi ZATCA QR, MENA VAT, IBAN, GS1 GTIN-14, ISO 6346 & EOSB
+
+- Author: Eng. Nadeem Mohamed Badr El-Din (https://nadeembadr.com, ORCID 0009-0005-5836-2631)
+- Organization: NBrain (https://nbra.in)
+- Repository: https://github.com/NBrain-Studio/nbrain-sqlite-d1-mena
+- Technical Paper (PDF): https://nbrain-studio.github.io/nbrain-sqlite-d1-mena/nbrain_wave9_mena_regulatory_kernels_2026.pdf
+- Official MCP Registry ID: io.github.NBrain-Studio/nbrain-sqlite-d1-mena
+- License: MIT

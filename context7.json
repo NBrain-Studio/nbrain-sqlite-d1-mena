@@ -1,0 +1,15 @@
+{
+  "projectTitle": "nbrain-sqlite-d1-mena: Embedded SQLite3, Node node:sqlite, Cloudflare D1 & Turso LibSQL MENA Compliance UDF Pack",
+  "description": "Deterministic SQLite3 UDF extension & pure-SQL Cloudflare D1 / Turso LibSQL triggers for Saudi ZATCA TLV QR, 2/3-decimal MENA VAT, Arab IBAN MOD-97, GS1 GTIN-14, ISO 6346 containers & Saudi EOSB.",
+  "folders": [
+    "python",
+    "js",
+    "sql",
+    "tests"
+  ],
+  "excludeFolders": [
+    "node_modules",
+    "target",
+    "vendor"
+  ]
+}

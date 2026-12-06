@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbrain-sqlite-mena"
+version = "1.0.0"
+description = "Deterministic SQLite3, Node node:sqlite, Cloudflare D1 & Turso LibSQL MENA Compliance UDF Pack by NBrain."
+readme = "../README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Eng. Nadeem Mohamed Badr El-Din", email = "hi@nadeembadr.com"}]
